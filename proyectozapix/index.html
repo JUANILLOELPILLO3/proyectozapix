@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Zappix | Inicio</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/menu.js" defer></script>
+</head>
+<body>
+
+<header>
+  <h1>ZAPPIX</h1>
+  <p>Zapatillas de lujo · Exclusividad · Experiencia premium</p>
+</header>
+
+<nav>
+  <a href="index.html">Inicio</a>
+  <a href="empresa.html">Empresa</a>
+  <a href="entorno.html">Entorno</a>
+  <a href="modelo.html">Modelo</a>
+  <a href="marketing.html">Marketing</a>
+  <a href="operaciones.html">Operaciones</a>
+  <a href="recursos.html">RRHH</a>
+</nav>
+
+<!-- 👇 TODO el contenido dentro de main -->
+<main>
+
+  <section class="cards">
+
+    <div class="card" onclick="togglePanel('i1')">
+      <h2>¿Qué es Zappix?</h2>
+      <p>Proyecto empresarial enfocado al mercado sneaker premium.</p>
+      <div class="panel" id="i1">
+        <p>
+          Combina diseño exclusivo, autenticidad garantizada y una experiencia
+          digital avanzada orientada al cliente.
+        </p>
+        <a href="empresa.html">→ Ver la empresa</a>
+      </div>
+    </div>
+
+    <div class="card" onclick="togglePanel('i2')">
+      <h2>Visión</h2>
+      <p>Ser una marca referente en zapatillas de lujo.</p>
+      <div class="panel" id="i2">
+        <p>
+          Basada en calidad, personalización, innovación tecnológica y valores
+          sostenibles.
+        </p>
+        <a href="modelo.html">→ Modelo de negocio</a>
+      </div>
+    </div>
+
+  </section>
+
+</main>
+<!-- 👆 fin del main -->
+
+<footer>
+  <div class="footer-content">
+    <div><span>Zappix</span> · Plan de Empresa</div>
+    <div>DAW · IPE II · Curso 2024/25</div>
+    <div>Alejandra Tena · Juan López · Adrián Rodríguez</div>
+  </div>
+</footer>
+
+</body>
+</html>
